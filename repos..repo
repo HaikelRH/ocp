@@ -1,0 +1,12 @@
+[rhel9-baseos]
+name= RHEL 9 BaseOS
+baseurl=file:///mnt/rhel9/BaseOS/
+enabled=1
+gpgcheck=0
+
+[rhel9-appstream]
+name= RHEL 9 AppStream
+baseurl=file:///mnt/rhel9/AppStream/
+enabled=1
+gpgcheck=0
+
